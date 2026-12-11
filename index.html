@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radiografía de Rentabilidad · Luciano Hormazabal</title>
+<meta name="description" content="Sesión 1 a 1 gratuita para dueños de pymes: descubre cuánto ganas de verdad, dónde se te va la plata y por dónde partir para que tu negocio te deje más cada mes.">
+<meta name="theme-color" content="#0B2236">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Radiografía de Rentabilidad gratuita · Luciano Hormazabal">
+<meta property="og:description" content="Para dueños de pymes que venden bien, pero a fin de mes no les queda la plata que debería.">
+<meta property="og:image" content="luciano.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23143A5A'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='%23F2A93B' text-anchor='middle'%3ELH%3C/text%3E%3C/svg%3E">
+<style>html{scroll-behavior:smooth}body{margin:0;background:#0B2236}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+
+<style>
+.lhrr{
+  --navy:#143A5A; --ink-bg:#0B2236; --amber:#F2A93B; --green:#17845A;
+  --bone:#F6F3EE; --ink:#1A1F24; --slate:#5B6B7A; --white:#FFFFFF;
+  font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  color:var(--ink); line-height:1.6; -webkit-font-smoothing:antialiased;
+}
+.lhrr *,.lhrr *::before,.lhrr *::after{box-sizing:border-box;margin:0;padding:0}
+.lhrr .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.lhrr h1,.lhrr h2,.lhrr .btn,.lhrr .bar{font-family:'Montserrat',sans-serif}
+.lhrr strong{font-weight:700}
+.lhrr .hl{color:var(--amber)}
+
+/* Franja superior */
+.lhrr .bar{background:var(--amber);color:var(--ink-bg);text-align:center;
+  font-weight:800;font-size:15px;letter-spacing:.06em;text-transform:uppercase;padding:14px 16px}
+
+/* Botón */
+.lhrr .btn{display:block;width:100%;max-width:520px;margin:0 auto;border:0;cursor:pointer;
+  background:var(--amber);color:var(--ink-bg);font-weight:800;font-size:clamp(17px,4.4vw,21px);
+  letter-spacing:.03em;text-transform:uppercase;text-align:center;text-decoration:none;
+  padding:20px 22px;border-radius:14px;box-shadow:0 8px 24px rgba(242,169,59,.28);
+  transition:transform .15s ease,box-shadow .15s ease}
+.lhrr .btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(242,169,59,.38)}
+.lhrr .btn:focus-visible{outline:3px solid var(--white);outline-offset:3px}
+.lhrr .note{font-size:13px;color:rgba(255,255,255,.7);text-align:center;margin-top:14px}
+.lhrr .note strong{color:var(--white)}
+
+/* Hero */
+.lhrr .hero{background:radial-gradient(120% 80% at 50% 0%,#17426A 0%,var(--ink-bg) 62%);
+  color:var(--white);text-align:center;padding:56px 0 60px}
+.lhrr .brand{display:inline-block;font-family:'Montserrat',sans-serif;font-weight:800;
+  font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);
+  border:1.5px solid rgba(242,169,59,.55);border-radius:999px;padding:8px 16px;margin-bottom:26px}
+.lhrr .hero h1{font-weight:800;font-size:clamp(28px,6.4vw,42px);line-height:1.18;margin-bottom:20px}
+.lhrr .hero p.lead{font-size:clamp(17px,4.2vw,20px);color:rgba(255,255,255,.88);margin:0 auto 30px;max-width:600px}
+.lhrr .hero p.lead strong{color:var(--white)}
+.lhrr .cta-label{font-size:16px;color:rgba(255,255,255,.8);margin-bottom:14px}
+
+/* Secciones */
+.lhrr section{padding:60px 0}
+.lhrr h2{font-weight:800;font-size:clamp(24px,5.6vw,32px);line-height:1.2;text-align:center;margin-bottom:34px}
+.lhrr .light{background:var(--bone);color:var(--ink)}
+.lhrr .light h2{color:var(--navy)}
+.lhrr .dark{background:var(--navy);color:var(--white)}
+.lhrr .dark h2{color:var(--white)}
+
+/* Tarjetas */
+.lhrr .cards{display:grid;gap:16px}
+.lhrr .card{display:flex;gap:16px;align-items:flex-start;border-radius:16px;padding:22px 20px}
+.lhrr .light .card{background:var(--white);border:1px solid #E7E1D7;box-shadow:0 2px 10px rgba(20,58,90,.05)}
+.lhrr .dark .card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.lhrr .ico{flex:0 0 38px;height:38px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:20px}
+.lhrr .light .ico{background:rgba(20,58,90,.08);color:var(--navy)}
+.lhrr .dark .ico{background:rgba(23,132,90,.22);color:#5FD3A2}
+.lhrr .card p{font-size:16.5px}
+.lhrr .light .card p{color:#3A4550}
+.lhrr .card p strong{display:block;font-size:17.5px;margin-bottom:4px}
+.lhrr .light .card p strong{color:var(--navy)}
+.lhrr .dark .card p{color:rgba(255,255,255,.82)}
+.lhrr .dark .card p strong{color:var(--white)}
+
+/* Bio */
+.lhrr .bio{display:grid;gap:28px;align-items:center}
+.lhrr .photo{width:220px;height:220px;border-radius:50%;overflow:hidden;margin:0 auto;
+  border:5px solid var(--white);box-shadow:0 0 0 3px var(--amber),0 14px 34px rgba(20,58,90,.22)}
+.lhrr .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.lhrr .name{font-family:'Montserrat',sans-serif;font-weight:800;font-size:26px;letter-spacing:.04em;color:var(--navy);text-align:center;margin-bottom:6px}
+.lhrr .role{text-align:center;color:var(--slate);font-size:15px;margin-bottom:22px}
+.lhrr .bio-text p{font-size:17px;color:#2E3842;margin-bottom:16px}
+.lhrr .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 22px}
+.lhrr .stat{background:var(--white);border:1px solid #E7E1D7;border-radius:14px;padding:16px 14px;text-align:center}
+.lhrr .stat b{display:block;font-family:'Inter',sans-serif;font-weight:700;font-variant-numeric:tabular-nums;
+  font-size:clamp(20px,5vw,26px);color:var(--green);line-height:1.15;margin-bottom:4px}
+.lhrr .stat span{font-size:13.5px;color:var(--slate);line-height:1.35;display:block}
+.lhrr .quote{border-left:4px solid var(--amber);background:var(--white);border-radius:0 12px 12px 0;
+  padding:16px 18px;font-weight:600;color:var(--navy);font-size:17.5px;margin:8px 0 30px}
+.lhrr .light .btn{box-shadow:0 8px 22px rgba(20,58,90,.18)}
+
+/* Pie */
+.lhrr footer{background:var(--ink-bg);color:rgba(255,255,255,.6);text-align:center;font-size:13px;padding:26px 16px}
+
+@media (min-width:760px){
+  .lhrr .bio{grid-template-columns:240px 1fr}
+  .lhrr .name,.lhrr .role{text-align:left}
+  .lhrr .photo{width:240px;height:240px}
+}
+</style>
+
+
+</head>
+<body>
+<div class="lhrr">
+
+  <div class="bar">Exclusivo para empresarios y dueños de pymes</div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="wrap">
+      <span class="brand">Radiografía de Rentabilidad</span>
+      <h1>¿Cuánto te <span class="hl">quedó</span> realmente el mes pasado?</h1>
+      <p class="lead">Abrí algunos horarios esta semana para ofrecer una <strong>Radiografía de Rentabilidad gratuita</strong> de tu negocio: una sesión 1 a 1 donde vemos con tus números <strong>cuánto estás ganando de verdad, dónde se te va la plata y por dónde partir</strong> para que tu pyme te deje más cada mes.</p>
+      <p class="cta-label">Haz clic abajo y pide tu horario:</p>
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd-H1AIH5v--8CmtaSQxah8XLq4hUI1bOzh1MGfV7vGt9ED1g/viewform" target="_blank" rel="noopener">Quiero mi Radiografía de Rentabilidad</a>
+      <p class="note">*Los horarios son pocos porque las sesiones las hago <strong>yo personalmente</strong> y pueden agotarse en cualquier momento.</p>
+    </div>
+  </header>
+
+  <!-- PARA QUIÉN ES -->
+  <section class="light">
+    <div class="wrap">
+      <h2>¿Para quién es la Radiografía?</h2>
+      <div class="cards">
+        <div class="card"><div class="ico">✓</div><p><strong>Para el dueño que vende bien, pero no sabe cuánto gana.</strong>Facturas, pagas, cobras… y a fin de mes no tienes claro si el negocio te dejó plata o no.</p></div>
+        <div class="card"><div class="ico">✓</div><p><strong>Para el que llega a fin de mes con el estómago apretado.</strong>No sabes si te va a alcanzar para sueldos, imposiciones y proveedores, aunque el mes “se vendió bien”.</p></div>
+        <div class="card"><div class="ico">✓</div><p><strong>Para el que siente que trabaja cada vez más y gana lo mismo.</strong>Tu contador te hace los impuestos, pero nadie te dice qué hacer con los números.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO -->
+  
+
+  <!-- PARA QUÉ SIRVE -->
+  <section class="dark">
+    <div class="wrap">
+      <h2>¿Para qué sirve esta Radiografía?</h2>
+      <div class="cards">
+        <div class="card"><div class="ico">✓</div><p><strong>Para que tu negocio te deje más plata cada mes.</strong>Utilidad en tu bolsillo, no solo más ventas.</p></div>
+        <div class="card"><div class="ico">✓</div><p><strong>Para saber cuánto ganas realmente cada mes.</strong>Con números claros, no a ojo.</p></div>
+        <div class="card"><div class="ico">✓</div><p><strong>Para llegar a fin de mes tranquilo.</strong>Con sueldos, imposiciones y proveedores cubiertos, sin sustos.</p></div>
+      </div>
+      <div style="margin-top:36px">
+        <p class="cta-label" style="text-align:center;color:rgba(255,255,255,.8);margin-bottom:14px">Haz clic abajo y pide tu horario:</p>
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd-H1AIH5v--8CmtaSQxah8XLq4hUI1bOzh1MGfV7vGt9ED1g/viewform" target="_blank" rel="noopener">Quiero mi Radiografía de Rentabilidad</a>
+        <p class="note">*Los horarios son pocos y pueden agotarse en cualquier momento.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIO -->
+  <section class="light">
+    <div class="wrap">
+      <h2>¿Quién está detrás de la Radiografía?</h2>
+      <div class="bio">
+        <div class="photo"><img src="luciano.jpg" alt="Luciano Hormazabal" width="240" height="240" ></div>
+        <div>
+          <p class="name">LUCIANO HORMAZABAL</p>
+          <p class="role">Ingeniero UC · MBA · Control de gestión</p>
+        </div>
+      </div>
+      <div class="bio-text" style="margin-top:22px">
+        <p>Soy ingeniero UC y MBA, y pasé casi 20 años en control de gestión de grandes empresas.</p>
+        <div class="stats">
+          <div class="stat"><b>US$4.534 M</b><span>presupuesto que consolidaba en LAN Airlines</span></div>
+          <div class="stat"><b>7 países</b><span>que controlé para Sodexo en Europa Central y Oriental, desde París</span></div>
+        </div>
+        <p>Después emprendí y viví en carne propia lo que vive cualquier dueño de pyme: hacerlo todo y que el negocio no me dejara lo suficiente. Hoy dirijo mi propia agencia y fui socio en un proyecto que llegó a facturar <strong>US$400.000 al año</strong>.</p>
+        <p>Mi trabajo es llevar lo que hacen las grandes empresas para controlar su plata a la realidad de una pyme de 3 a 10 personas, con herramientas simples y sin jerga.</p>
+        <p class="quote">Un negocio que no sabe cuánto gana tiene a su dueño con su futuro en manos de otros. Quiero ayudarte a cambiar eso.</p>
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd-H1AIH5v--8CmtaSQxah8XLq4hUI1bOzh1MGfV7vGt9ED1g/viewform" target="_blank" rel="noopener">Quiero mi Radiografía de Rentabilidad</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>Luciano Hormazabal · Todos los derechos reservados © 2026</footer>
+</div>
+
+
+</body>
+</html>
